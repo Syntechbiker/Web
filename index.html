@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syntech Biker Accessories | MotoGP Premium Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800;900&family=Rajdhani:wght@600;700&family=Teko:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* ========================================================
+           ESTILOS AGRESIVOS TIPO MOTOGP - SYNTECH BIKER
+           ======================================================== */
+        :root {
+            --bg-pista: #08090b;       /* Negro asfalto profundo */
+            --bg-carbono: #12141c;     /* Gris fibra de carbono */
+            --rojo-motogp: #ff003c;    /* Rojo vivo de alta velocidad */
+            --amarillo-pista: #ffe600; /* Amarillo de bandera deportiva */
+            --texto-blanco: #ffffff;
+            --texto-gris: #8f9cae;
+            --fuente-titulos: 'Orbitron', sans-serif;
+            --fuente-numeros: 'Teko', sans-serif;
+            --fuente-base: 'Rajdhani', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-pista);
+            color: var(--texto-blanco);
+            font-family: var(--fuente-base);
+            font-size: 18px;
+            letter-spacing: 0.5px;
+            background-image: linear-gradient(rgba(8, 9, 11, 0.96), rgba(8, 9, 11, 0.96)), 
+                              radial-gradient(#ff003c 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+        }
+
+        /* LÍNEA DE COMPETICIÓN SUPERIOR */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--rojo-motogp), var(--amarillo-pista), var(--rojo-motogp));
+            z-index: 2000;
+        }
+
+        /* ENCABEZADO (NAVBAR) */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            background-color: rgba(18, 20, 28, 0.95);
+            border-bottom: 3px solid var(--rojo-motogp);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        /* ESTILOS INTERNOS DEL LOGO SVG */
+        .logo-svg {
+            width: 55px;
+            height: 55px;
+            filter: drop-shadow(0px 0px 8px rgba(255, 0, 60, 0.5));
+            transition: transform 0.3s ease;
+        }
+
+        .logo-container:hover .logo-svg {
+            transform: scale(1.05) rotate(-3deg);
+        }
+
+        .logo h2 {
+            font-family: var(--fuente-titulos);
+            font-weight: 900;
+            font-size: 1.6rem;
+            text-transform: uppercase;
+            font-style: italic;
+            line-height: 1;
+        }
+
+        .logo span {
+            color: var(--rojo-motogp);
+            text-shadow: 0 0 10px rgba(255, 0, 60, 0.5);
+        }
+
+        .navbar nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        .navbar nav ul li a {
+            color: var(--texto-blanco);
+            text-decoration: none;
+            font-family: var(--fuente-titulos);
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+        }
+
+        .navbar nav ul li a:hover {
+            color: var(--amarillo-pista);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            min-height: 45vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(180deg, rgba(18,20,28,0.85) 0%, rgba(8,9,11,1) 100%), 
+                        url('https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?q=80&w=1200') no-repeat center center/cover;
+            border-bottom: 1px solid #1f2431;
+        }
+
+        .hero-content h1 {
+            font-family: var(--fuente-titulos);
+            font-size: 2.6rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            font-style: italic;
+            line-height: 1.1;
+            margin-bottom: 15px;
+        }
+
+        .hero-content h1 span {
+            color: var(--rojo-motogp);
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            color: var(--texto-gris);
+            max-width: 600px;
+            margin: 0 auto 25px auto;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--rojo-motogp) 0%, #b3002a 100%);
+            color: white;
+            padding: 12px 35px;
+            font-family: var(--fuente-titulos);
+            font-weight: 800;
+            text-transform: uppercase;
+            font-style: italic;
+            text-decoration: none;
+            clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+            box-shadow: 0 5px 20px rgba(255, 0, 60, 0.4);
+            transition: 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+        }
+
+        /* SECCIONES Y CONTENEDORES */
+        .section-title {
+            text-align: center;
+            padding: 50px 20px 30px 20px;
+        }
+
+        .section-title h2 {
+            font-family: var(--fuente-titulos);
+            font-size: 2.3rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            font-style: italic;
+        }
+
+        .section-title h2 span {
+            color: var(--rojo-motogp);
+        }
+
+        .section-title p {
+            color: var(--texto-gris);
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .catalog-section {
+            padding: 0 4% 60px 4%;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* TARJETAS DE ACCESORIOS */
+        .product-card {
+            background-color: var(--bg-carbono);
+            border-radius: 4px;
+            overflow: hidden;
+            border: 2px solid #1f2431;
+            position: relative;
+            transition: 0.3s ease;
+        }
+
+        .product-card:hover {
+            border-color: var(--rojo-motogp);
+            transform: translateY(-4px);
+        }
+
+        .badge {
+            position: absolute;
+            top: 15px;
+            left: -5px;
+            background-color: var(--amarillo-pista);
+            color: #000;
+            padding: 4px 15px;
+            font-family: var(--fuente-titulos);
+            font-weight: 900;
+            font-style: italic;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            transform: skewX(-15deg);
+            z-index: 10;
+            box-shadow: 2px 2px 0px #000;
+        }
+
+        .product-img {
+            width: 100%;
+            height: 230px;
+            background-color: #08090b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 2px solid #1f2431;
+        }
+
+        .product-img img {
+            max-width: 85%;
+            max-height: 85%;
+            object-fit: contain;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .category {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: var(--texto-gris);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 3px;
+        }
+
+        .product-info h3 {
+            font-family: var(--fuente-titulos);
+            font-size: 1.3rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .code {
+            font-size: 0.9rem;
+            color: var(--texto-gris);
+            margin-bottom: 15px;
+        }
+
+        .code span {
+            color: var(--texto-blanco);
+            background: #1f2431;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+
+        /* PRECIO Y BOTÓN INTERACTIVO */
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 2px dashed #1f2431;
+            padding-top: 15px;
+        }
+
+        .price {
+            font-family: var(--fuente-numeros);
+            font-size: 2.4rem;
+            color: var(--amarillo-pista);
+            line-height: 1;
+        }
+
+        .btn-order {
+            background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-family: var(--fuente-titulos);
+            font-weight: 900;
+            font-style: italic;
+            text-transform: uppercase;
+            cursor: pointer;
+            clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* CENTRO DE ATENCIÓN Y RECLAMOS */
+        .support-section {
+            background-color: #050608;
+            padding: 40px 4% 60px 4%;
+            border-top: 3px solid var(--rojo-motogp);
+        }
+
+        .support-channels {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
+        .channel-card {
+            background-color: var(--bg-carbono);
+            padding: 35px 25px;
+            border-radius: 4px;
+            text-align: center;
+            border: 2px solid #1f2431;
+        }
+
+        .icon-channel {
+            font-size: 2.5rem;
+            color: var(--rojo-motogp);
+            margin-bottom: 15px;
+        }
+
+        .channel-card h3 {
+            font-family: var(--fuente-titulos);
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
+        .channel-card p {
+            color: var(--texto-gris);
+            font-size: 1rem;
+            margin-bottom: 25px;
+        }
+
+        .btn-support {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: transparent;
+            color: white;
+            border: 2px solid #25d366;
+            padding: 12px 20px;
+            font-family: var(--fuente-titulos);
+            font-weight: 800;
+            font-style: italic;
+            text-transform: uppercase;
+            text-decoration: none;
+            clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+        }
+
+        .btn-support.tech {
+            border-color: var(--rojo-motogp);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #000;
+            border-top: 1px solid #1f2431;
+            font-family: var(--fuente-titulos);
+            font-size: 0.85rem;
+            color: var(--texto-gris);
+        }
+
+        @media (max-width: 768px) {
+            .navbar { flex-direction: column; gap: 12px; }
+            .products-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo-container">
+            <!-- LOGO SVG PREMIUM INTEGRADO (Estilo Racing/Velocidad) -->
+            <svg class="logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <!-- Gradiente de velocidad para las alas del isotipo -->
+                    <linearGradient id="motoRed" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ff003c" />
+                        <stop offset="100%" stop-color="#990024" />
+                    </linearGradient>
+                    <linearGradient id="motoYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffe600" />
+                        <stop offset="100%" stop-color="#ff9900" />
+                    </linearGradient>
+                </defs>
+                <!-- Fondo del Isotipo Shield / Pista -->
+                <path d="M15 20 L85 20 L75 75 L50 90 L25 75 Z" fill="#12141c" stroke="#1f2431" stroke-width="2"/>
+                <!-- Ala de velocidad izquierda (Rojo MotoGP) -->
+                <path d="M25 35 L55 35 L45 55 L20 55 Z" fill="url(#motoRed)" />
+                <!-- Ala de velocidad derecha superior (Amarillo Pista) -->
+                <path d="M40 43 L75 43 L70 55 L35 55 Z" fill="url(#motoYellow)" />
+                <!-- Línea de corte central agresiva -->
+                <path d="M30 63 L80 63 L75 71 L25 71 Z" fill="#ffffff" />
+            </svg>
+            
+            <div class="logo">
+                <h2>SYNTECH <span>BIKER</span></h2>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#soporte">Soporte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>ACCESORIOS DE <span>ALTO RENDIMIENTO</span></h1>
+            <p>Despacha la potencia de tu moto con componentes estilo racing. Listos para enviar con atención directa.</p>
+            <a href="#catalogo" class="btn-primary">Ver Catálogo</a>
+        </div>
+    </section>
+
+    <section id="catalogo" class="catalog-section">
+        <div class="section-title">
+            <h2>PROD_<span>CATÁLOGO</span></h2>
+            <p>Presiona ordenar para saltar directo al WhatsApp de Ventas.</p>
+        </div>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="badge">NUEVO STOCK</div>
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?q=80&w=300" alt="Exploradoras">
+                </div>
+                <div class="product-info">
+                    <span class="category">ILUMINACIÓN / SEGURIDAD</span>
+                    <h3>Exploradoras LED Ultra 250cc</h3>
+                    <p class="code">CÓDIGO: <span>ACC-LED-01</span></p>
+                    <div class="price-row">
+                        <span class="price">$45.00</span>
+                        <button class="btn-order" onclick="abrirWhatsAppVentas('Exploradoras LED Ultra 250cc', 'ACC-LED-01', '45.00')">
+                            <i class="fab fa-whatsapp"></i> ORDENAR
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=300" alt="Sliders">
+                </div>
+                <div class="product-info">
+                    <span class="category">PROTECCIÓN RÍGIDA</span>
+                    <h3>Sliders de Motor Reforzados</h3>
+                    <p class="code">CÓDIGO: <span>ACC-SLI-02</span></p>
+                    <div class="price-row">
+                        <span class="price">$35.00</span>
+                        <button class="btn-order" onclick="abrirWhatsAppVentas('Sliders de Motor Reforzados', 'ACC-SLI-02', '35.00')">
+                            <i class="fab fa-whatsapp"></i> ORDENAR
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="soporte" class="support-section">
+        <div class="section-title">
+            <h2>CENTRO_DE_<span>CONTROL</span></h2>
+            <p>Canales oficiales independientes para soporte inmediato.</p>
+        </div>
+
+        <div class="support-channels">
+            <div class="channel-card">
+                <i class="fas fa-flag-checkered icon-channel"></i>
+                <h3>DEPARTAMENTO DE VENTAS</h3>
+                <p>Pedidos en curso, cotizaciones rápidas y verificación de stock para entrega de accesorios.</p>
+                <a href="https://api.whatsapp.com/send?phone=50373552655&text=Hola%20Syntech%20Ventas,%20solicito%20informaci%C3%B3n%20sobre%20los%20accesorios." target="_blank" class="btn-support">
+                    <i class="fab fa-whatsapp"></i> Línea Ventas
+                </a>
+            </div>
+
+            <div class="channel-card">
+                <i class="fas fa-gauge-high icon-channel"></i>
+                <h3>SOPORTE Y RECLAMOS</h3>
+                <p>Reporte de fallas, aplicaciones de garantía, devoluciones o problemas con su entrega.</p>
+                <a href="https://api.whatsapp.com/send?phone=50377560373&text=Hola%20Syntech%20Soporte,%20necesito%20asistencia%20técnica%20con%20un%20accesorio." target="_blank" class="btn-support tech">
+                    <i class="fas fa-headset"></i> Línea Soporte
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SYNTECH BIKER ACCESSORIES | PREMIUM RACING DIVISION</p>
+    </footer>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyAzcgI47PDKTHXLzUCE29R0K-wHftt7q5g",
+            authDomain: "syntech-bikers.firebaseapp.com",
+            projectId: "syntech-bikers",
+            storageBucket: "syntech-bikers.firebasestorage.app",
+            messagingSenderId: "71459333501",
+            appId: "1:71459333501:web:77f93bd88ae7e0e7f0ec14"
+        };
+
+        const app = initializeApp(firebaseConfig);
+
+        function abrirWhatsAppVentas(nombreProducto, codigo, precio) {
+            const numeroVentas = "50373552655";
+            const mensajeWhatsApp = `¡Hola Syntech! Me interesa comprar el siguiente accesorio:\n\n📦 *Producto:* ${nombreProducto}\n🔢 *Código:* ${codigo}\n💰 *Valor:* $${precio}\n\nPor favor, confírmenme existencias para coordinar la entrega.`;
+            
+            const urlWebhook = "https://tu-webhook-aqui.com/api/pedidos"; 
+
+            const datosPedido = {
+                origen: "Catalogo_MotoGP",
+                producto: nombreProducto,
+                codigo: codigo,
+                precio: precio,
+                fecha: new Date().toLocaleString("es-SV", {timeZone: "America/El_Salvador"})
+            };
+
+            fetch(urlWebhook, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(datosPedido)
+            }).catch(err => console.log("Webhook log silent"));
+
+            const mensajeLimpio = encodeURIComponent(mensajeWhatsApp);
+            window.open(`https://api.whatsapp.com/send?phone=${numeroVentas}&text=${mensajeLimpio}`, '_blank');
+        }
+
+        window.abrirWhatsAppVentas = abrirWhatsAppVentas;
+    </script>
+</body>
+</html>
+
+
